@@ -97,10 +97,83 @@ document.addEventListener('click', function (e) {
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap">
-    <div class="sec-head"><h2>How it works</h2></div>
-    <ol class="steps3"><li><b>Call or text</b><p>Tell us what you have and where it is. A photo or two helps us plan the right crew and truck.</p></li><li><b>We confirm the details</b><p>We talk through the job with you and agree on exactly what is going and give you a clear price up front, before anyone arrives.</p></li><li><b>We haul it away</b><p>Our uniformed crew arrives in a marked Swift vehicle, loads everything and leaves the space clean.</p></li></ol>
+<section class="sec proc" id="process">
+  <div class="wrap proc-grid">
+    <div class="proc-left">
+      <div class="sec-head reveal">
+        <h2>Simple from the first call.</h2>
+        <p>Three steps, and you only have to do the first one.</p>
+      </div>
+      <ol class="tl" id="tl">
+        <li class="tl-step reveal">
+          <span class="tl-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <div class="tl-body"><span class="tl-tag">Your part</span><h3>Call or text us</h3><p>Tell us what you have and where it is. A photo or two helps, but it is not required.</p></div>
+        </li>
+        <li class="tl-step reveal" style="--d:.08s">
+          <span class="tl-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="tl-body"><span class="tl-tag ours">Our part</span><h3>We confirm details and price</h3><p>We talk through the job with you, agree on exactly what is going and give you a clear price up front, then set a time that works.</p></div>
+        </li>
+        <li class="tl-step reveal" style="--d:.16s">
+          <span class="tl-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a1.6 1.6 0 1 0 0-.01M17 19a1.6 1.6 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <div class="tl-body"><span class="tl-tag ours">Our part</span><h3>We haul it away</h3><p>Our uniformed crew arrives in a marked Swift vehicle, loads everything and cleans up after.</p></div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="proc-right reveal" style="--d:.1s">
+      <form class="rq" id="rq" data-preset="Appliances" aria-label="Text us your junk removal request" novalidate>
+        <div class="rq-form">
+          <h3>Rather write? Text us the details.</h3>
+          <p class="rq-sub">Fill this in and it becomes a text message to us. Your Messages app opens with it typed out, and you press send.</p>
+
+          <div class="seg" role="radiogroup" aria-label="Type of job">
+            <label><input type="radio" name="kind" value="Home" checked><span>Home</span></label>
+            <label><input type="radio" name="kind" value="Business"><span>Business</span></label>
+          </div>
+
+          <div class="rq-row">
+            <label class="fld"><span>Name</span><input name="name" autocomplete="name" required></label>
+            <label class="fld"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(702)" required></label>
+          </div>
+
+          <label class="fld"><span>Address</span><input name="address" autocomplete="street-address" placeholder="Street, city" required></label>
+
+          <div class="dd" id="dd">
+            <span class="dd-lab" id="ddLab">What needs to go?</span>
+            <button class="dd-btn" type="button" id="ddBtn" aria-haspopup="true" aria-expanded="false" aria-labelledby="ddLab ddVal"><span class="dd-val" id="ddVal">Select all that apply</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="dd-panel" id="ddPanel" role="group" aria-labelledby="ddLab" hidden>
+              <label><input type="checkbox" name="item" value="Furniture"><span>Furniture</span></label>
+              <label><input type="checkbox" name="item" value="Mattresses"><span>Mattresses</span></label>
+              <label><input type="checkbox" name="item" value="Appliances"><span>Appliances</span></label>
+              <label><input type="checkbox" name="item" value="Yard debris"><span>Yard debris</span></label>
+              <label><input type="checkbox" name="item" value="Construction"><span>Construction</span></label>
+              <label><input type="checkbox" name="item" value="Cleanout"><span>Cleanout</span></label>
+              <label><input type="checkbox" name="item" value="Office"><span>Office</span></label>
+              <label><input type="checkbox" name="item" value="Electronics"><span>Electronics</span></label>
+              <label><input type="checkbox" name="item" value="Other"><span>Other</span></label>
+              <label><input type="checkbox" name="item" value="Not sure"><span>Not sure</span></label>
+            </div>
+          </div>
+
+          <label class="fld"><span>Tell us about the job <i>(optional)</i></span><textarea name="message" rows="3" placeholder="What you have, where it is, any stairs or tight access, when you need it gone."></textarea></label>
+
+          <p class="rq-err" id="rqErr" role="alert" hidden></p>
+          <button class="btn btn-accent btn-lg rq-go" type="submit"><svg><use href="#msg"/></svg><span>Text this to us</span></button>
+          <p class="rq-alt">This sends a text message to (702) 483-8279. Prefer to talk? <a href="tel:+17024838279">Call us instead</a>.</p>
+        </div>
+
+        <div class="rq-done" id="rqDone" hidden>
+          <svg class="tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#c9520f" stroke-width="2.5"/><path d="M15 27l8 8 14-16" fill="none" stroke="#c9520f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3 id="rqThanks">Your text is ready. Press send.</h3>
+          <p id="rqHow">Your Messages app should have opened with this typed out. Press <strong>send</strong> to text it to Swift Junk Removal. We do not receive it until you do.</p>
+          <pre class="rq-msg" id="rqPreview"></pre>
+          <a class="btn btn-accent btn-lg" id="rqSms" href="sms:+17024838279"><svg><use href="#msg"/></svg>Open Messages</a>
+          <button class="btn btn-light rq-copy" type="button" id="rqCopy">Copy the message</button>
+          <p class="rq-tip">Tip: tap the + in Messages to add photos of the job. They help us price it faster.</p>
+          <button class="rq-edit" type="button" id="rqEdit">Change my details</button>
+        </div>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -159,6 +232,7 @@ document.addEventListener('click', function (e) {
   <a href="sms:+17024838279" class="dock-text"><svg><use href="#msg"/></svg>Text a photo</a>
 </div>
 
+<script src="/js/quote.js"></script>
 <script src="/js/inner.js"></script>
 </body>
 </html>
