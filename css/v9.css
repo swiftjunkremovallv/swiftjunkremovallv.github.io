@@ -489,3 +489,11 @@ html.intro-on{overflow:hidden}
 .dd-panel input:checked+span{font-weight:600}
 .dd-panel input:checked+span::before{background-color:var(--navy);border-color:var(--navy);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .dd-panel input:focus-visible+span{outline:2px solid var(--orange);outline-offset:-2px}
+
+/* ---------- inner pages: homepage-style hero photo, facts and area ---------- */
+.pg-media{margin-top:clamp(36px,5vw,56px);height:min(66vh,640px);min-height:320px}
+.pg-media .frame{border-radius:22px}
+.more-svc{margin-top:clamp(56px,7vw,96px)}
+.rel-cols{columns:2;column-gap:clamp(32px,6vw,88px)}
+.rel-cols a{break-inside:avoid}
+@media (max-width:720px){.pg-media{height:46vh;min-height:280px}.rel-cols{columns:1}}

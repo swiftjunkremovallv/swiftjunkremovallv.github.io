@@ -4,17 +4,6 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   function clamp(v) { return Math.max(0, Math.min(1, v)); }
 
-  /* quiet reveal on scroll (inner pages have no other reveal script) */
-  var items = $$('#process .reveal');
-  if ('IntersectionObserver' in window && !reduce) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
-  }
-
   /* timeline progress */
   var tl = $('#tl'), tlSteps = $$('.tl-step');
   function tlFrame() {
