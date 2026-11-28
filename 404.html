@@ -29,6 +29,19 @@
 <link rel="stylesheet" href="/css/v9.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[]}</script>
+<!-- Google tag (Google Ads AW-341570209): call/text button clicks are tracked as conversions -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-341570209"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-341570209');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+  if (!a) return;
+  gtag('event', 'conversion', { send_to: a.href.indexOf('tel:') === 0 ? 'AW-341570209/4GzJCIf88cAdEKHl76IB' : 'AW-341570209/_a2NCIr88cAdEKHl76IB' });
+});
+</script>
 </head>
 <body class="inner">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -66,7 +79,7 @@
     <p>Licensed and insured junk removal serving Las Vegas and Henderson, Nevada.</p>
     <p class="foot-links"><a href="tel:+17024838279">(702) 483-8279</a><a href="mailto:swift-junkremoval@outlook.com">swift-junkremoval@outlook.com</a></p>
     <div class="foot-cols">
-      <nav aria-label="Services"><h2>Services</h2><a href="/furniture-removal-las-vegas/">Furniture removal</a><a href="/appliance-removal-las-vegas/">Appliance removal</a><a href="/mattress-removal-las-vegas/">Mattress removal</a><a href="/garage-cleanout-las-vegas/">Garage and storage cleanouts</a><a href="/estate-cleanout-las-vegas/">Estate and move-out cleanouts</a><a href="/construction-debris-removal-las-vegas/">Construction debris removal</a><a href="/yard-waste-removal-las-vegas/">Yard waste removal</a><a href="/commercial-junk-removal-las-vegas/">Office and commercial</a></nav>
+      <nav aria-label="Services"><h2>Services</h2><a href="/furniture-removal-las-vegas/">Furniture removal</a><a href="/appliance-removal-las-vegas/">Appliance removal</a><a href="/mattress-removal-las-vegas/">Mattress removal</a><a href="/garage-cleanout-las-vegas/">Garage and storage cleanouts</a><a href="/estate-cleanout-las-vegas/">Estate and move-out cleanouts</a><a href="/construction-debris-removal-las-vegas/">Construction debris removal</a><a href="/yard-waste-removal-las-vegas/">Yard waste removal</a><a href="/commercial-junk-removal-las-vegas/">Office and commercial</a><a href="/same-day-junk-removal-las-vegas/">Same-day junk removal</a><a href="/hot-tub-removal-las-vegas/">Hot tub and spa removal</a><a href="/move-out-cleanout-las-vegas/">Move-out and apartment cleanouts</a><a href="/eviction-cleanout-las-vegas/">Rental, eviction and foreclosure cleanouts</a><a href="/hoarder-cleanout-las-vegas/">Hoarder cleanouts</a><a href="/storage-unit-cleanout-las-vegas/">Storage unit cleanouts</a><a href="/shed-removal-las-vegas/">Shed removal and light demolition</a><a href="/electronics-removal-las-vegas/">TV and electronics removal</a><a href="/exercise-equipment-removal-las-vegas/">Treadmill and exercise equipment removal</a><a href="/piano-removal-las-vegas/">Piano and pool table removal</a></nav>
       <nav aria-label="Service areas"><h2>Service areas</h2><a href="/junk-removal-las-vegas-nv/">Las Vegas</a><a href="/junk-removal-henderson-nv/">Henderson</a><a href="/junk-removal-north-las-vegas-nv/">North Las Vegas</a><a href="/junk-removal-summerlin-nv/">Summerlin</a><a href="/junk-removal-spring-valley-nv/">Spring Valley</a><a href="/junk-removal-enterprise-nv/">Enterprise</a><a href="/junk-removal-paradise-nv/">Paradise</a><a href="/junk-removal-boulder-city-nv/">Boulder City</a></nav>
     </div>
     <p class="fine">&copy; 2026 Swift Junk Removal. All rights reserved.</p>

@@ -189,6 +189,7 @@
         ? 'Your Messages app should have opened with this typed out. Press <strong>send</strong> to text it to Swift Junk Removal. We do not receive it until you do.'
         : 'Texting works from a phone. Copy the message below and send it to <strong>(702) 483-8279</strong>, or open this page on your phone. We do not receive anything until you send the text.';
       rq.classList.toggle('desk', !phoneOn);
+      if (window.gtag) gtag('event', 'conversion', { send_to: 'AW-341570209/_a2NCIr88cAdEKHl76IB' });
       $('.rq-form', rq).hidden = true; $('#rqDone').hidden = false;
       rq.scrollIntoView({ block: 'center', behavior: 'smooth' });
       if (phoneOn) window.location.href = smsHref(body);
